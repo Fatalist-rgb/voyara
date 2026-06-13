@@ -34,3 +34,5 @@ next-env.d.ts
 # source scrape (not part of the app)
 /_src_jetset
 /_imggen
+
+.vercel
