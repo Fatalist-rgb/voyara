@@ -19,7 +19,7 @@ const parisienne = Parisienne({
   display: "swap",
 });
 
-const SITE = "https://voyara-smoky.vercel.app";
+const SITE = "https://voyara-phi.vercel.app";
 
 export const metadata: Metadata = {
   metadataBase: new URL(SITE),
