@@ -26,6 +26,9 @@ yarn-error.log*
 
 # vercel
 .vercel
+artifacts/
+voyara-current-assets.jpg
+voyara-generated-assets.jpg
 
 # typescript
 *.tsbuildinfo
